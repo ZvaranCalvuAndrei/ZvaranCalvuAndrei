@@ -10,3 +10,11 @@ as a junior programmer.
 2. https://www.linkedin.com/in/r%C4%83zvan-v%C3%A2lcu-b3207165/
 ^ that's https://www.linkedin.com/in/răzvan-vâlcu-b3207165/
 
+---
+
+## Featured project: InstantPDF
+
+[**InstantPDF.net**](https://www.instantpdf.net/) — Free PDF and Office tools with no sign-up and no watermarks. Twelve core tools (merge, split, extract, remove, organize, rotate, images ↔ PDF, page numbers, watermark, crop, remove header/footer) process files entirely in your browser with no upload; five Word/PowerPoint conversions and one scanned-PDF OCR tool run as clearly labeled temporary server jobs that delete files when done. Free and supported by optional tips.
+
+- Open-source MIT browser PDF engine: [instantpdf-local](https://github.com/ZvaranCalvuAndrei/instantpdf-local)
+- Live zero-upload demo: https://zvarancalvuandrei.github.io/instantpdf-local/
